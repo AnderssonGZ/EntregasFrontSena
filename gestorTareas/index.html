@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Gestor de tareas</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo">Gestor de tareas</h1>
+        <div class="head">
+            <label for="tarea" class="label">Ingrese su tarea</label>
+            <input type="text" id="entrada" class="input">
+            <select name="estado" class="select" id="status">
+            <option value="pendiente" class="rojo">Pendiente</option>
+            <option value="enProceso" class="amarillo">En Proceso</option>
+            <option value="completado" class="rojo">Completado</option>
+            </select>
+            <button class="button" id="btnAgregar" >Agregar</button>
+        </div>
+        <h1 class="titulo">Lista de tareas</h1>
+        <div class="contenedorListas" id="contenedorCards">
+            
+        </div>
+
+    </div>
+    
+</body>
+    <script src="./index.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</html>
